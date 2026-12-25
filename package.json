@@ -1,0 +1,43 @@
+{
+    "name": "rcesium",
+    "version": "0.0.7",
+    "description": "",
+    "author": "Kris Papercut <krispcut@gmail.com>",
+    "license": "MIT",
+    "main": "./lib/index.js",
+    "types": "./lib/index.d.ts",
+    "scripts": {
+        "prepublishOnly": "npm run build",
+        "build": "tsc -b",
+        "watch": "tsc -b --watch"
+    },
+    "keywords": [
+        "cesium",
+        "maps",
+        "earth"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/kearisp/rcesium.git"
+    },
+    "homepage": "https://github.com/kearisp/rcesium/blob/master/README.md",
+    "peerDependencies": {
+        "cesium": "1.x",
+        "react": ">=16.8",
+        "react-dom": ">=16.8"
+    },
+    "devDependencies": {
+        "@types/node": "^25.5.0",
+        "@types/react": "^19.2.14",
+        "@types/react-dom": "^19.2.3",
+        "cesium": "^1.76.0",
+        "react": "*",
+        "react-dom": "*",
+        "typescript": "^5.9.3"
+    },
+    "eslintConfig": {
+        "extends": [
+            "./tsconfig.json"
+        ]
+    }
+}
